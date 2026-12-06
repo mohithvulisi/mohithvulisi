@@ -7,7 +7,7 @@
 
   <!-- Left column: Total Contributions -->
   <g transform="translate(24, 62)">
-    <text x="64" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">133</text>
+    <text x="64" y="28" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#e6edf3">135</text>
     <text x="64" y="48" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#8b949e">Contributions (1Y)</text>
     <text x="64" y="65" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" fill="#8b949e">Mar 5 – Present</text>
   </g>
@@ -36,7 +36,7 @@
   <!-- Bottom summary strip -->
   <rect x="24" y="150" width="447" height="28" rx="6" fill="#161b22" stroke="#21262d"/>
   <text x="80" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">Repos <tspan font-weight="700" fill="#e6edf3">13</tspan></text>
-  <text x="192" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">Commits <tspan font-weight="700" fill="#e6edf3">116</tspan></text>
+  <text x="192" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">Commits <tspan font-weight="700" fill="#e6edf3">118</tspan></text>
   <text x="304" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">PRs <tspan font-weight="700" fill="#e6edf3">1</tspan></text>
   <text x="415" y="168" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">Active Days <tspan font-weight="700" fill="#e6edf3">18</tspan></text>
 </svg>
